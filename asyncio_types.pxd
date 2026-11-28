@@ -17,9 +17,10 @@ typedef enum fut_state FutureState;
     ctypedef struct TaskObj:
         pass
 
-    ctypedef class _asyncio.Future [object FutureObj]:
-        pass
+    ctypedef extern class _asyncio.Future [object FutureObj]: # type: ignore 
+        pass # type: ignore
 
-    ctypedef class _asyncio.Task [object TaskObj]:
-        pass
+    ctypedef extern class _asyncio.Task [object TaskObj]: # type: ignore
+        pass # type: ignore
+
 
