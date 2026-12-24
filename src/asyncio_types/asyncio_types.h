@@ -60,7 +60,6 @@ typedef struct TaskObj {
     PyObject* dict;
     PyObject* task_weakreflist;
     _PyErr_StackItem task_cancelled_exc_state;
-    _PyErr_StackItem task_cancelled_exc_state;
     PyObject *task_fut_waiter;
     PyObject *task_coro;
     PyObject *task_name;
