@@ -1,0 +1,18 @@
+[project]
+name = "asyncio-types"
+version = "0.1.0"
+description = "Private library for testing asyncio types in Cython"
+readme = "README.md"
+authors = [
+    { name = "Vizonex", email = "VizonexBusiness@gmail.com" }
+]
+requires-python = ">=3.9"
+dependencies = []
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Private :: Do Not Upload",
+]
+
+[build-system]
+requires = ["setuptools>=61", "cython"]
+build-backend = "setuptools.build_meta"
