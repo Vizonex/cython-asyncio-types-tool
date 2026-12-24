@@ -10,6 +10,9 @@ extern "C" {
 
 #include <Python.h>
 
+/* Needed for 3.12+ otherwise cython assumes it's a heap-type */
+#define CYTHON_USE_TYPE_SPECS
+
 #define CPYTHON_ASYNCIO_MINIMAL_SUPPORTED_VERSION 9
 #define CPYTHON_ASYNCIO_NEWEST_SUPPORTED_VERSION 16
 
